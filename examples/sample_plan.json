@@ -1,0 +1,178 @@
+{
+  "schema": "paper2ppt-plan/1.0",
+  "example": true,
+  "note": "Synthetic example case (not an official case). It is meant to be read with examples/README.md after make_demo.py and prepare create the demo work directory.",
+  "meta": {
+    "title": "Dose-dependent activation of a synthetic reporter in human cells",
+    "subtitle": "A. Researcher, B. Scientist, C. Colleague",
+    "audience": "First-year PhD students in biomedical engineering",
+    "duration_min": 10,
+    "language": "en",
+    "slide_count": 8,
+    "case_id": "demo-regular",
+    "uncertainty": [
+      "This is a synthetic example plan, not a result for an official case.",
+      "Figure images were extracted from the synthetic PDF; verify each crop before reuse."
+    ],
+    "limitations": []
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "kind": "title",
+      "layout": "Title Slide",
+      "title": "Dose-dependent activation of a synthetic reporter in human cells",
+      "subtitle": "A. Researcher, B. Scientist, C. Colleague",
+      "claim": "A synthetic reporter can be used for dose-controlled studies in the tested cell backgrounds.",
+      "source": "p. 1, title page",
+      "notes": "Open with the question, not the title: can a synthetic reporter be trusted across a dose range? Say that the evidence is a controlled four-dose assay, and that the claim will be bounded at the end. The title page is p. 1.\n\nTransition: start with why the question matters."
+    },
+    {
+      "id": "s2",
+      "kind": "question",
+      "layout": "Title and Content",
+      "title": "Does reporter signal rise monotonically with dose?",
+      "claim": "Whether reporter signal stays predictable across a dose range remains unclear.",
+      "bullets": [
+        {
+          "text": "Previous work used one dose and no side-by-side vehicle comparison.",
+          "evidence": "p. 1, Introduction"
+        },
+        {
+          "text": "The authors ask whether the response is monotonic and replicates across backgrounds.",
+          "evidence": "p. 1, Introduction"
+        }
+      ],
+      "source": "p. 1, Introduction",
+      "notes": "State the gap first: single-dose experiments cannot separate a threshold from a monotonic response. Then ask the question in one sentence. If asked, point back to the abstract's first sentence on p. 1.\n\nTransition: the next page shows the comparison that makes the question testable."
+    },
+    {
+      "id": "s3",
+      "kind": "method",
+      "layout": "Title and Content",
+      "title": "The study uses a controlled four-dose assay with a vehicle control",
+      "claim": "The study measured normalized reporter signal at four doses with six samples per dose.",
+      "bullets": [
+        {
+          "text": "Three cell backgrounds; 0, 5, 10 and 20 µM; vehicle-treated samples served as the control.",
+          "evidence": "p. 1, Materials and methods"
+        },
+        {
+          "text": "Six independent samples per dose across three independent experiments.",
+          "evidence": "p. 1, Materials and methods"
+        },
+        {
+          "text": "Treated and control groups were compared.",
+          "evidence": "p. 1, Materials and methods"
+        }
+      ],
+      "source": "p. 1, Materials and methods",
+      "notes": "Explain the three choices that make the result interpretable: the dose range, the vehicle control, and the replication. Do not read the protocol; point to the controlled comparison.\n\nTransition: go straight to the dose response."
+    },
+    {
+      "id": "s4",
+      "kind": "result",
+      "layout": "Two Content",
+      "title": "The reporter signal increased by 12.5% at 10 µM compared with vehicle",
+      "claim": "At 10 µM the reporter signal was 12.5% above vehicle; at 20 µM it reached 5.1-fold over baseline.",
+      "bullets": [
+        {
+          "text": "At 20 µM the signal reached 5.1-fold over baseline.",
+          "evidence": "p. 1, Results; p. 1, Figure 1"
+        }
+      ],
+      "figure": {
+        "path": "figures/fig-01-Figure-1-p1.png",
+        "label": "Figure 1",
+        "caption": "Figure 1 | Dose-dependent reporter signal. Values are mean ± s.d. (n = 6 per dose); the dashed line marks the vehicle control.",
+        "source": "p. 1, Figure 1",
+        "type": "data",
+        "provenance": "this_paper"
+      },
+      "source": "p. 1, Figure 1; p. 1, Results",
+      "notes": "Let the audience look at the figure before speaking; point to the 10 µM and 20 µM points and say the effect size. The dashed line is the vehicle control, and the error bars show n = 6. This is a data figure, not a schematic.\n\nTransition: the next page asks whether the effect replicates."
+    },
+    {
+      "id": "s5",
+      "kind": "result",
+      "layout": "Two Content",
+      "title": "The effect replicated in two of three cell backgrounds",
+      "claim": "The direction was consistent in the third background, but the response was weaker.",
+      "bullets": [
+        {
+          "text": "The third background showed a weaker response, but the direction was consistent.",
+          "evidence": "p. 2, Results; p. 2, Figure 2"
+        }
+      ],
+      "figure": {
+        "path": "figures/fig-02-Figure-2-p2.png",
+        "label": "Figure 2",
+        "caption": "Figure 2 | Replication across three cell backgrounds. Bars show relative reporter signal at 10 µM (mean ± s.d., n = 6).",
+        "source": "p. 2, Figure 2",
+        "type": "data",
+        "provenance": "this_paper"
+      },
+      "source": "p. 2, Figure 2; p. 2, Results",
+      "notes": "Do not overstate replication: two of three backgrounds showed the effect and the third was weaker. Say clearly that this is a boundary on generalization, not a failure of the primary result.\n\nTransition: summarize the measurements in the table."
+    },
+    {
+      "id": "s6",
+      "kind": "table",
+      "layout": "Title and Content",
+      "title": "The signal was higher than vehicle at every tested dose above 0 µM",
+      "claim": "The signal was higher than vehicle at every tested dose above 0 µM.",
+      "table": {
+        "label": "Table 1",
+        "caption": "Table 1 | Cohort characteristics and reporter signal. Values are mean ± s.d.",
+        "source": "p. 2, Table 1",
+        "headers": ["Group", "n", "Mean signal", "s.d.", "Relative to vehicle"],
+        "rows": [
+          ["Vehicle", "6", "1.00", "0.08", "1.00"],
+          ["5 µM", "6", "1.04", "0.11", "1.04"],
+          ["10 µM", "6", "1.13", "0.09", "1.13"],
+          ["20 µM", "6", "5.10", "0.42", "5.10"]
+        ]
+      },
+      "source": "p. 2, Table 1",
+      "notes": "Use the table as a check, not a second story. Point to the 10 µM and 20 µM rows and say that the means agree with the figure. If asked, explain that n = 6 and the values are mean ± s.d.\n\nTransition: now state what the study cannot claim."
+    },
+    {
+      "id": "s7",
+      "kind": "limitation",
+      "layout": "Title and Content",
+      "title": "This study is limited to three cell backgrounds and a 24 h observation window",
+      "claim": "The study did not test in vivo conditions and calls for more backgrounds.",
+      "bullets": [
+        {
+          "text": "The study is limited to three cell backgrounds and a 24 h observation window.",
+          "evidence": "p. 2, Limitations"
+        },
+        {
+          "text": "The study did not test in vivo conditions and calls for more backgrounds.",
+          "evidence": "p. 2, Limitations"
+        }
+      ],
+      "source": "p. 2, Limitations",
+      "notes": "Name the boundary before the conclusion. Three backgrounds and 24 h are the scope of the claim; in vivo performance was not tested. Do not apologize for the paper; state the limits plainly.\n\nTransition: return to the opening question."
+    },
+    {
+      "id": "s8",
+      "kind": "conclusion",
+      "layout": "Title and Content",
+      "title": "In the tested cell backgrounds, the synthetic reporter responds monotonically to dose",
+      "claim": "The 12.5% effect at 10 µM and 5.1-fold at 20 µM are reproducible.",
+      "bullets": [
+        {
+          "text": "The 12.5% effect at 10 µM and 5.1-fold at 20 µM are reproducible.",
+          "evidence": "p. 3, Conclusion"
+        },
+        {
+          "text": "These findings support further testing but do not establish in vivo performance.",
+          "evidence": "p. 3, Conclusion"
+        }
+      ],
+      "source": "p. 3, Conclusion",
+      "notes": "Answer the opening question in one sentence and keep the scope: the tested cell backgrounds. Restate the two effect sizes and the in vivo limitation. Do not introduce a new result.\n\nClosing line: the value of the paper is a dose-controlled calibration that still needs validation outside these backgrounds."
+    }
+  ]
+}
